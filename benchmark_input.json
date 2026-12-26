@@ -1,0 +1,510 @@
+{
+  "jobs": [
+    {
+      "id": "j000",
+      "arrival": 0,
+      "model": "DeepSeek8B",
+      "prompt": 691,
+      "out": 314,
+      "vram": 7054
+    },
+    {
+      "id": "j001",
+      "arrival": 0.1,
+      "model": "DeepSeek8B",
+      "prompt": 337,
+      "out": 756,
+      "vram": 7054
+    },
+    {
+      "id": "j002",
+      "arrival": 0.1,
+      "model": "DeepSeek8B",
+      "prompt": 193,
+      "out": 94,
+      "vram": 7054
+    },
+    {
+      "id": "j003",
+      "arrival": 0.1,
+      "model": "DeepSeek8B",
+      "prompt": 1162,
+      "out": 680,
+      "vram": 7054
+    },
+    {
+      "id": "j004",
+      "arrival": 0.1,
+      "model": "DeepSeek8B",
+      "prompt": 1458,
+      "out": 782,
+      "vram": 7054
+    },
+    {
+      "id": "j005",
+      "arrival": 1.6,
+      "model": "DeepSeek8B",
+      "prompt": 1334,
+      "out": 348,
+      "vram": 7054
+    },
+    {
+      "id": "j006",
+      "arrival": 1.6,
+      "model": "DeepSeek14B",
+      "prompt": 454,
+      "out": 778,
+      "vram": 10956
+    },
+    {
+      "id": "j007",
+      "arrival": 3.1,
+      "model": "DeepSeek8B",
+      "prompt": 446,
+      "out": 284,
+      "vram": 7054
+    },
+    {
+      "id": "j008",
+      "arrival": 3.5,
+      "model": "DeepSeek8B",
+      "prompt": 906,
+      "out": 163,
+      "vram": 7054
+    },
+    {
+      "id": "j009",
+      "arrival": 3.9,
+      "model": "DeepSeek14B",
+      "prompt": 1364,
+      "out": 334,
+      "vram": 10956
+    },
+    {
+      "id": "j010",
+      "arrival": 3.9,
+      "model": "DeepSeek14B",
+      "prompt": 1226,
+      "out": 191,
+      "vram": 10956
+    },
+    {
+      "id": "j011",
+      "arrival": 5.4,
+      "model": "DeepSeek8B",
+      "prompt": 728,
+      "out": 707,
+      "vram": 7054
+    },
+    {
+      "id": "j012",
+      "arrival": 5.8,
+      "model": "DeepSeek8B",
+      "prompt": 270,
+      "out": 110,
+      "vram": 7054
+    },
+    {
+      "id": "j013",
+      "arrival": 5.9,
+      "model": "DeepSeek14B",
+      "prompt": 291,
+      "out": 302,
+      "vram": 10956
+    },
+    {
+      "id": "j014",
+      "arrival": 5.9,
+      "model": "DeepSeek8B",
+      "prompt": 1056,
+      "out": 714,
+      "vram": 7054
+    },
+    {
+      "id": "j015",
+      "arrival": 6.3,
+      "model": "DeepSeek8B",
+      "prompt": 855,
+      "out": 278,
+      "vram": 7054
+    },
+    {
+      "id": "j016",
+      "arrival": 6.7,
+      "model": "DeepSeek8B",
+      "prompt": 1455,
+      "out": 137,
+      "vram": 7054
+    },
+    {
+      "id": "j017",
+      "arrival": 6.8,
+      "model": "DeepSeek8B",
+      "prompt": 629,
+      "out": 231,
+      "vram": 7054
+    },
+    {
+      "id": "j018",
+      "arrival": 8.3,
+      "model": "DeepSeek8B",
+      "prompt": 1438,
+      "out": 768,
+      "vram": 7054
+    },
+    {
+      "id": "j019",
+      "arrival": 8.4,
+      "model": "DeepSeek8B",
+      "prompt": 242,
+      "out": 298,
+      "vram": 7054
+    },
+    {
+      "id": "j020",
+      "arrival": 8.4,
+      "model": "DeepSeek14B",
+      "prompt": 949,
+      "out": 338,
+      "vram": 10956
+    },
+    {
+      "id": "j021",
+      "arrival": 8.4,
+      "model": "DeepSeek8B",
+      "prompt": 1289,
+      "out": 799,
+      "vram": 7054
+    },
+    {
+      "id": "j022",
+      "arrival": 8.8,
+      "model": "DeepSeek8B",
+      "prompt": 1150,
+      "out": 469,
+      "vram": 7054
+    },
+    {
+      "id": "j023",
+      "arrival": 10.3,
+      "model": "DeepSeek8B",
+      "prompt": 413,
+      "out": 316,
+      "vram": 7054
+    },
+    {
+      "id": "j024",
+      "arrival": 10.7,
+      "model": "DeepSeek14B",
+      "prompt": 1005,
+      "out": 661,
+      "vram": 10956
+    },
+    {
+      "id": "j025",
+      "arrival": 12.2,
+      "model": "DeepSeek8B",
+      "prompt": 411,
+      "out": 585,
+      "vram": 7054
+    },
+    {
+      "id": "j026",
+      "arrival": 13.7,
+      "model": "DeepSeek8B",
+      "prompt": 224,
+      "out": 176,
+      "vram": 7054
+    },
+    {
+      "id": "j027",
+      "arrival": 13.8,
+      "model": "DeepSeek8B",
+      "prompt": 992,
+      "out": 674,
+      "vram": 7054
+    },
+    {
+      "id": "j028",
+      "arrival": 13.8,
+      "model": "DeepSeek8B",
+      "prompt": 1348,
+      "out": 543,
+      "vram": 7054
+    },
+    {
+      "id": "j029",
+      "arrival": 14.2,
+      "model": "unsupported",
+      "prompt": 151,
+      "out": 760,
+      "vram": 25000
+    },
+    {
+      "id": "j030",
+      "arrival": 14.2,
+      "model": "DeepSeek8B",
+      "prompt": 1227,
+      "out": 337,
+      "vram": 7054
+    },
+    {
+      "id": "j031",
+      "arrival": 14.6,
+      "model": "DeepSeek8B",
+      "prompt": 1018,
+      "out": 225,
+      "vram": 7054
+    },
+    {
+      "id": "j032",
+      "arrival": 16.1,
+      "model": "DeepSeek8B",
+      "prompt": 667,
+      "out": 576,
+      "vram": 7054
+    },
+    {
+      "id": "j033",
+      "arrival": 16.2,
+      "model": "DeepSeek8B",
+      "prompt": 345,
+      "out": 704,
+      "vram": 7054
+    },
+    {
+      "id": "j034",
+      "arrival": 16.6,
+      "model": "DeepSeek14B",
+      "prompt": 1167,
+      "out": 687,
+      "vram": 10956
+    },
+    {
+      "id": "j035",
+      "arrival": 16.7,
+      "model": "DeepSeek8B",
+      "prompt": 458,
+      "out": 616,
+      "vram": 7054
+    },
+    {
+      "id": "j036",
+      "arrival": 16.7,
+      "model": "DeepSeek8B",
+      "prompt": 1128,
+      "out": 83,
+      "vram": 7054
+    },
+    {
+      "id": "j037",
+      "arrival": 16.7,
+      "model": "DeepSeek14B",
+      "prompt": 757,
+      "out": 309,
+      "vram": 10956
+    },
+    {
+      "id": "j038",
+      "arrival": 16.7,
+      "model": "DeepSeek8B",
+      "prompt": 1289,
+      "out": 144,
+      "vram": 7054
+    },
+    {
+      "id": "j039",
+      "arrival": 16.7,
+      "model": "DeepSeek14B",
+      "prompt": 269,
+      "out": 609,
+      "vram": 10956
+    },
+    {
+      "id": "j040",
+      "arrival": 16.8,
+      "model": "DeepSeek8B",
+      "prompt": 1101,
+      "out": 626,
+      "vram": 7054
+    },
+    {
+      "id": "j041",
+      "arrival": 16.9,
+      "model": "DeepSeek8B",
+      "prompt": 1370,
+      "out": 497,
+      "vram": 7054
+    },
+    {
+      "id": "j042",
+      "arrival": 17.0,
+      "model": "DeepSeek14B",
+      "prompt": 539,
+      "out": 794,
+      "vram": 10956
+    },
+    {
+      "id": "j043",
+      "arrival": 17.4,
+      "model": "DeepSeek8B",
+      "prompt": 1458,
+      "out": 446,
+      "vram": 7054
+    },
+    {
+      "id": "j044",
+      "arrival": 18.9,
+      "model": "DeepSeek14B",
+      "prompt": 1052,
+      "out": 187,
+      "vram": 10956
+    },
+    {
+      "id": "j045",
+      "arrival": 19.0,
+      "model": "DeepSeek8B",
+      "prompt": 820,
+      "out": 85,
+      "vram": 7054
+    },
+    {
+      "id": "j046",
+      "arrival": 19.1,
+      "model": "DeepSeek8B",
+      "prompt": 142,
+      "out": 136,
+      "vram": 7054
+    },
+    {
+      "id": "j047",
+      "arrival": 19.1,
+      "model": "DeepSeek8B",
+      "prompt": 192,
+      "out": 402,
+      "vram": 7054
+    },
+    {
+      "id": "j048",
+      "arrival": 19.1,
+      "model": "DeepSeek8B",
+      "prompt": 698,
+      "out": 749,
+      "vram": 7054
+    },
+    {
+      "id": "j049",
+      "arrival": 20.6,
+      "model": "DeepSeek8B",
+      "prompt": 398,
+      "out": 648,
+      "vram": 7054
+    },
+    {
+      "id": "j050",
+      "arrival": 22.1,
+      "model": "DeepSeek8B",
+      "prompt": 1096,
+      "out": 480,
+      "vram": 7054
+    },
+    {
+      "id": "j051",
+      "arrival": 22.2,
+      "model": "DeepSeek8B",
+      "prompt": 1477,
+      "out": 505,
+      "vram": 7054
+    },
+    {
+      "id": "j052",
+      "arrival": 22.6,
+      "model": "DeepSeek8B",
+      "prompt": 1084,
+      "out": 119,
+      "vram": 7054
+    },
+    {
+      "id": "j053",
+      "arrival": 22.6,
+      "model": "DeepSeek8B",
+      "prompt": 822,
+      "out": 175,
+      "vram": 7054
+    },
+    {
+      "id": "j054",
+      "arrival": 22.7,
+      "model": "DeepSeek8B",
+      "prompt": 1226,
+      "out": 523,
+      "vram": 7054
+    },
+    {
+      "id": "j055",
+      "arrival": 22.8,
+      "model": "DeepSeek8B",
+      "prompt": 698,
+      "out": 537,
+      "vram": 7054
+    },
+    {
+      "id": "j056",
+      "arrival": 22.9,
+      "model": "DeepSeek14B",
+      "prompt": 282,
+      "out": 517,
+      "vram": 10956
+    },
+    {
+      "id": "j057",
+      "arrival": 22.9,
+      "model": "DeepSeek8B",
+      "prompt": 1235,
+      "out": 79,
+      "vram": 7054
+    },
+    {
+      "id": "j058",
+      "arrival": 22.9,
+      "model": "DeepSeek14B",
+      "prompt": 612,
+      "out": 234,
+      "vram": 10956
+    },
+    {
+      "id": "j059",
+      "arrival": 24.4,
+      "model": "DeepSeek8B",
+      "prompt": 565,
+      "out": 474,
+      "vram": 7054
+    }
+  ],
+  "devices": {
+    "3080": {
+      "vram": 10240,
+      "load": 2.153,
+      "rates": {
+        "DeepSeek8B": [
+          4041.63,
+          106.57
+        ]
+      }
+    },
+    "5080": {
+      "vram": 16303,
+      "load": 2.5,
+      "rates": {
+        "DeepSeek8B": [
+          4501.62,
+          128.73
+        ],
+        "DeepSeek14B": [
+          2937.12,
+          75.03
+        ]
+      }
+    }
+  }
+}

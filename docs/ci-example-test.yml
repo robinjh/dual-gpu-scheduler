@@ -1,0 +1,15 @@
+name: CPU tests
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python validate.py
+      - run: python validate_workload.py
+      - run: python test_live.py
+      - run: python test_busy_retry.py
+      - run: python run_varied_live.py --policy mef

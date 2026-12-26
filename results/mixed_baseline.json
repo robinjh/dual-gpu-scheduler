@@ -1,0 +1,165 @@
+{
+  "single": {
+    "mean_s": 6.1175,
+    "correct": 12,
+    "completed": 23,
+    "runs": [
+      {
+        "seconds": 7.641,
+        "correct": 6,
+        "completed": 12,
+        "assignment": {
+          "5080": 12
+        },
+        "overlap": false,
+        "by_size": {
+          "short": {
+            "correct": 4,
+            "total": 4
+          },
+          "medium": {
+            "correct": 0,
+            "total": 4
+          },
+          "long": {
+            "correct": 2,
+            "total": 4
+          }
+        }
+      },
+      {
+        "seconds": 4.594,
+        "correct": 6,
+        "completed": 11,
+        "assignment": {
+          "5080": 12
+        },
+        "overlap": false,
+        "by_size": {
+          "short": {
+            "correct": 4,
+            "total": 4
+          },
+          "medium": {
+            "correct": 0,
+            "total": 4
+          },
+          "long": {
+            "correct": 2,
+            "total": 4
+          }
+        }
+      }
+    ]
+  },
+  "rr": {
+    "mean_s": 4.523,
+    "correct": 12,
+    "completed": 24,
+    "runs": [
+      {
+        "seconds": 4.687,
+        "correct": 6,
+        "completed": 12,
+        "assignment": {
+          "3080": 6,
+          "5080": 6
+        },
+        "overlap": true,
+        "by_size": {
+          "short": {
+            "correct": 4,
+            "total": 4
+          },
+          "medium": {
+            "correct": 0,
+            "total": 4
+          },
+          "long": {
+            "correct": 2,
+            "total": 4
+          }
+        }
+      },
+      {
+        "seconds": 4.359,
+        "correct": 6,
+        "completed": 12,
+        "assignment": {
+          "3080": 6,
+          "5080": 6
+        },
+        "overlap": true,
+        "by_size": {
+          "short": {
+            "correct": 4,
+            "total": 4
+          },
+          "medium": {
+            "correct": 0,
+            "total": 4
+          },
+          "long": {
+            "correct": 2,
+            "total": 4
+          }
+        }
+      }
+    ]
+  },
+  "mef": {
+    "mean_s": 3.2815,
+    "correct": 11,
+    "completed": 23,
+    "runs": [
+      {
+        "seconds": 3.328,
+        "correct": 6,
+        "completed": 12,
+        "assignment": {
+          "5080": 6,
+          "3080": 6
+        },
+        "overlap": true,
+        "by_size": {
+          "short": {
+            "correct": 4,
+            "total": 4
+          },
+          "medium": {
+            "correct": 0,
+            "total": 4
+          },
+          "long": {
+            "correct": 2,
+            "total": 4
+          }
+        }
+      },
+      {
+        "seconds": 3.235,
+        "correct": 5,
+        "completed": 11,
+        "assignment": {
+          "5080": 6,
+          "3080": 6
+        },
+        "overlap": true,
+        "by_size": {
+          "short": {
+            "correct": 3,
+            "total": 4
+          },
+          "medium": {
+            "correct": 0,
+            "total": 4
+          },
+          "long": {
+            "correct": 2,
+            "total": 4
+          }
+        }
+      }
+    ]
+  }
+}

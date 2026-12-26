@@ -1,0 +1,20 @@
+{
+  "rr": {
+    "makespan": 195.5897,
+    "mean_wait": 62.886,
+    "p95_latency": 155.6088,
+    "completed": 58.1,
+    "rejected": 1.9,
+    "throughput": 0.3006
+  },
+  "mef": {
+    "makespan": 149.1046,
+    "mean_wait": 55.7364,
+    "p95_latency": 113.0432,
+    "completed": 58.1,
+    "rejected": 1.9,
+    "throughput": 0.3912
+  },
+  "mef_faster_runs": 100,
+  "runs": 100
+}
